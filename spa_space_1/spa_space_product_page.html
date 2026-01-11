@@ -1,0 +1,155 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Spa•Space — Доглядовий засіб для обличчя</title>
+  <style>
+    :root{
+      --white:#f4f4f2;
+      --sage:#cfdcba;
+      --green:#3f5b1f;
+      --ochre:#d08c42;
+    }
+    body{
+      margin:0;
+      font-family: Arial, Helvetica, sans-serif;
+      background: var(--sage);
+      color:#1f2a16;
+    }
+    header{
+      background: var(--green);
+      color: var(--white);
+      padding:18px 28px;
+      display:flex;
+      justify-content:space-between;
+      align-items:center;
+    }
+    header h1{
+      margin:0;
+      font-size:22px;
+      letter-spacing:1px;
+    }
+    nav a{
+      color:var(--white);
+      margin-left:18px;
+      text-decoration:none;
+      font-size:14px;
+      opacity:.9;
+    }
+    .container{
+      max-width:1100px;
+      margin:40px auto;
+      padding:0 20px;
+    }
+    .card{
+      background:var(--white);
+      border-radius:18px;
+      box-shadow:0 12px 30px rgba(0,0,0,.12);
+      display:grid;
+      grid-template-columns:1fr 1fr;
+      gap:32px;
+      padding:32px;
+    }
+    .image-wrap{
+      background:linear-gradient(135deg, #e6edd7, var(--sage));
+      border-radius:16px;
+      display:flex;
+      align-items:center;
+      justify-content:center;
+      padding:20px;
+    }
+    .image-wrap img{
+      max-width:100%;
+      max-height:420px;
+      object-fit:contain;
+    }
+    .info h2{
+      margin-top:0;
+      font-size:30px;
+      color:var(--green);
+    }
+    .brand{
+      color:var(--ochre);
+      font-weight:bold;
+      letter-spacing:.5px;
+    }
+    .price{
+      font-size:24px;
+      margin:12px 0 18px;
+      color:var(--green);
+    }
+    .desc{
+      line-height:1.6;
+      font-size:15px;
+      margin-bottom:20px;
+    }
+    .desc strong{
+      color:var(--green);
+    }
+    .buy{
+      background:var(--ochre);
+      color:white;
+      border:none;
+      padding:14px 26px;
+      border-radius:12px;
+      font-size:16px;
+      cursor:pointer;
+      transition:.2s;
+    }
+    .buy:hover{background:#b87433;}
+    footer{
+      text-align:center;
+      padding:26px;
+      font-size:14px;
+      color:#3c4b2b;
+    }
+    @media(max-width:768px){
+      .card{grid-template-columns:1fr;}
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>Spa•Space</h1>
+    <nav>
+      <a href="#">Головна</a>
+      <a href="#">Каталог</a>
+      <a href="#">Про нас</a>
+    </nav>
+  </header>
+
+  <main class="container">
+    <div class="card">
+      <div class="image-wrap">
+        <img src="organiceskoe-maslo-dla-tela-i-setka-dla-volos 1.png"
+             alt="Доглядовий засіб для обличчя з евкаліптом Spa•Space" />
+      </div>
+      <div class="info">
+        <div class="brand">Spa•Space</div>
+        <h2>Сироватка для обличчя з евкаліптом</h2>
+        <div class="price">1 290 ₴</div>
+        <div class="desc">
+          <p>
+            Доглядова сироватка Spa•Space з екстрактом <strong>евкаліпта</strong> створена для щоденного догляду за шкірою обличчя, що потребує свіжості, балансу та відновлення. Легка текстура швидко вбирається, не залишаючи липкості.
+          </p>
+          <p>
+            Евкаліпт відомий своїми очищувальними, заспокійливими та тонізуючими властивостями. У косметичних формулах він допомагає зменшити відчуття втоми шкіри, вирівняти тон та підтримати природний захисний бар’єр.
+          </p>
+          <p>
+            Регулярне використання сироватки сприяє відчуттю чистоти та свіжості, робить шкіру більш гладкою та візуально здоровою. Аромат евкаліпта дарує легкий спа-ефект і відчуття глибокого дихання.
+          </p>
+          <p>
+            Наносьте 2–3 краплі засобу на очищену шкіру обличчя легкими масажними рухами вранці та ввечері перед кремом.
+          </p>
+        </div>
+        <button class="buy">Додати до кошика</button>
+      </div>
+    </div>
+  </main>
+
+  <footer>
+    © 2026 Spa•Space — демонстраційна сторінка товару
+  </footer>
+</body>
+</html>
